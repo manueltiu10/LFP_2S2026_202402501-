@@ -1,6 +1,7 @@
-digraph ArbolOperacion {
-  rankdir=TB;
-  n0 [label="SENO\n1.0", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n1 [label="90", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n0 -> n1;
+digraph Operaciones {
+  graph [rankdir=TB label="Resultado de operaciones" labelloc=t];
+  node [shape=ellipse style=filled fillcolor="yellow" fontcolor="red"];
+  N0 [label="SENO\n1"];
+  N1 [label="90"];
+  N0 -> N1;
 }

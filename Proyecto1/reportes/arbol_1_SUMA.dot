@@ -1,8 +1,9 @@
-digraph ArbolOperacion {
-  rankdir=TB;
-  n0 [label="SUMA\n9.82", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n1 [label="4.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n0 -> n1;
-  n2 [label="5.32", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n0 -> n2;
+digraph Operaciones {
+  graph [rankdir=TB label="Resultado de operaciones" labelloc=t];
+  node [shape=ellipse style=filled fillcolor="yellow" fontcolor="red"];
+  N0 [label="SUMA\n9.82"];
+  N1 [label="4.5"];
+  N0 -> N1;
+  N2 [label="5.32"];
+  N0 -> N2;
 }

@@ -1,12 +1,13 @@
-digraph ArbolOperacion {
-  rankdir=TB;
-  n0 [label="RESTA\n-995.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n1 [label="4.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n0 -> n1;
-  n2 [label="POTENCIA\n1000", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n3 [label="10", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n2 -> n3;
-  n4 [label="3", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
-  n2 -> n4;
-  n0 -> n2;
+digraph Operaciones {
+  graph [rankdir=TB label="Resultado de operaciones" labelloc=t];
+  node [shape=ellipse style=filled fillcolor="yellow" fontcolor="red"];
+  N0 [label="RESTA\n-995.5"];
+  N1 [label="4.5"];
+  N0 -> N1;
+  N2 [label="POTENCIA\n1000"];
+  N3 [label="10"];
+  N2 -> N3;
+  N4 [label="3"];
+  N2 -> N4;
+  N0 -> N2;
 }
