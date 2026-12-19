@@ -1,0 +1,26 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "SUMA";
+      "Valor1": 4.5;
+      "Valor2": 5.32
+    };
+    {
+      "Operacion": "RESTA";
+      "Valor1": 4.5;
+      "Valor2": {
+        "Operacion": "POTENCIA";
+        "Valor1": 10;
+        "Valor2": 3
+      }
+    };
+    {
+      "Operacion": "SENO";
+      "Valor1": 90
+    }
+  ];
+  "Texto": "Resultado de operaciones";
+  "Color-Fondo-Nodo": "Amarillo";
+  "Color-Fuente-Nodo": "Rojo";
+  "Forma-Nodo": "Circulo"
+}

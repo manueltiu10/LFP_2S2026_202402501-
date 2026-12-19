@@ -1,0 +1,6 @@
+digraph ArbolOperacion {
+  rankdir=TB;
+  n0 [label="SENO\n1.0", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n1 [label="90", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n0 -> n1;
+}

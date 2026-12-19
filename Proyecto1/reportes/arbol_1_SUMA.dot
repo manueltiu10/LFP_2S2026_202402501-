@@ -1,0 +1,8 @@
+digraph ArbolOperacion {
+  rankdir=TB;
+  n0 [label="SUMA\n9.82", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n1 [label="4.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n0 -> n1;
+  n2 [label="5.32", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n0 -> n2;
+}

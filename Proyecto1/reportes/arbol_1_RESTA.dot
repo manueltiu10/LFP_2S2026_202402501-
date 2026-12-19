@@ -1,0 +1,12 @@
+digraph ArbolOperacion {
+  rankdir=TB;
+  n0 [label="RESTA\n-995.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n1 [label="4.5", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n0 -> n1;
+  n2 [label="POTENCIA\n1000", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n3 [label="10", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n2 -> n3;
+  n4 [label="3", shape=circle, style=filled, fillcolor="yellow", fontcolor="red"];
+  n2 -> n4;
+  n0 -> n2;
+}

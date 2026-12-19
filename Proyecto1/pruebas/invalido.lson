@@ -1,0 +1,28 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "DIVISION";
+      "Valor1": 10;
+      "Valor2": 0
+    };
+    {
+      "Operacion": "SUMA",
+      "Valor1": 5;
+      "Valor2": 3
+    };
+    {
+      "Operacion": "RAIZ";
+      "Valor1": -4;
+      "Valor2": 2
+    };
+    {
+      "Operacion": "TANGENTE";
+      "Valor1": 90
+    };
+    {
+      "Operacion": "SUMA";
+      "Valor1": "cadena_sin_cerrar
+    }
+  ];
+  "Texto": "Prueba de errores"
+}
