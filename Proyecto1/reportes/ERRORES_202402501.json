@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "numero": 1,
+    "categoria": "MATEMATICO",
+    "lexema": "DIVISION",
+    "descripcion": "División entre cero no permitida",
+    "fila": 3,
+    "columna": 5
+  },
+  {
+    "numero": 2,
+    "categoria": "MATEMATICO",
+    "lexema": "RAIZ",
+    "descripcion": "Raíz de índice par de un número negativo: el resultado no es real",
+    "fila": 8,
+    "columna": 5
+  },
+  {
+    "numero": 3,
+    "categoria": "MATEMATICO",
+    "lexema": "INVERSO",
+    "descripcion": "INVERSO de cero no está definido",
+    "fila": 13,
+    "columna": 5
+  },
+  {
+    "numero": 4,
+    "categoria": "MATEMATICO",
+    "lexema": "TANGENTE",
+    "descripcion": "TANGENTE indefinida en ángulos de 90 + 180k grados",
+    "fila": 17,
+    "columna": 5
+  },
+  {
+    "numero": 5,
+    "categoria": "MATEMATICO",
+    "lexema": "MOD",
+    "descripcion": "Módulo entre cero no permitido",
+    "fila": 21,
+    "columna": 5
+  },
+  {
+    "numero": 6,
+    "categoria": "LEXICO",
+    "lexema": "@",
+    "descripcion": "Carácter no válido en LSON: '@'",
+    "fila": 28,
+    "columna": 18
+  },
+  {
+    "numero": 7,
+    "categoria": "ESTRUCTURA",
+    "lexema": "\"Valor2\"",
+    "descripcion": "Se esperaba ';' entre campos de la operación",
+    "fila": 34,
+    "columna": 7
+  }
+]

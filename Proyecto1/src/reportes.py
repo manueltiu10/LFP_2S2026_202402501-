@@ -29,8 +29,7 @@ COLORES = {
 }
 
 # Nombres en español -> formas de Graphviz.
-# OJO: el ejemplo del ingeniero usa "Circulo" y el grafo resultante se ve como óvalo,
-# por eso "circulo" se mapea a "ellipse". Si prefieres un círculo perfecto, cambia a "circle".
+# grafo resultante como óvalo,("ellipse")...círculo perfecto cambiar a "circle".
 FORMAS = {
     "circulo": "ellipse", "elipse": "ellipse", "oval": "ellipse", "ovalo": "ellipse",
     "rectangulo": "box", "caja": "box", "cuadrado": "square", "rombo": "diamond",
@@ -80,7 +79,8 @@ class GeneradorReportes:
         titulo: str = "Resultados LSON",
         arboles: list[str] | None = None,
     ) -> str:
-        ruta = os.path.join(self.carpeta_salida, f"RESULTADOS_{self.carnet}.html")
+        ##titulo para la pantalla principal(el inicio)
+        ruta = os.path.join(self.carpeta_salida, f"RESULTADOS.html")
         e = html.escape
 
         filas_tokens = "\n".join(

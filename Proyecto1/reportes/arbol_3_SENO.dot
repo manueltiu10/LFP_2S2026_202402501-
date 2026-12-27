@@ -1,7 +1,0 @@
-digraph Operaciones {
-  graph [rankdir=TB label="Resultado de operaciones" labelloc=t];
-  node [shape=ellipse style=filled fillcolor="yellow" fontcolor="red"];
-  N0 [label="SENO\n1"];
-  N1 [label="90"];
-  N0 -> N1;
-}

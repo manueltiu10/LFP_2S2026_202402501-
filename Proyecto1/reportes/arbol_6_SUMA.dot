@@ -1,0 +1,9 @@
+digraph Operaciones {
+  graph [rankdir=TB label="Prueba de errores" labelloc=t];
+  node [shape=ellipse style=filled fillcolor="gray" fontcolor="black"];
+  N0 [label="SUMA\n10"];
+  N1 [label="7"];
+  N0 -> N1;
+  N2 [label="3"];
+  N0 -> N2;
+}

@@ -1,21 +1,9 @@
 digraph Operaciones {
-  graph [rankdir=TB label="Resultado de operaciones" labelloc=t];
-  node [shape=ellipse style=filled fillcolor="yellow" fontcolor="red"];
-  N0 [label="SUMA\n9.82"];
-  N1 [label="4.5"];
+  graph [rankdir=TB label="Prueba de errores" labelloc=t];
+  node [shape=ellipse style=filled fillcolor="gray" fontcolor="black"];
+  N0 [label="SUMA\n10"];
+  N1 [label="7"];
   N0 -> N1;
-  N2 [label="5.32"];
+  N2 [label="3"];
   N0 -> N2;
-  N3 [label="RESTA\n-995.5"];
-  N4 [label="4.5"];
-  N3 -> N4;
-  N5 [label="POTENCIA\n1000"];
-  N6 [label="10"];
-  N5 -> N6;
-  N7 [label="3"];
-  N5 -> N7;
-  N3 -> N5;
-  N8 [label="SENO\n1"];
-  N9 [label="90"];
-  N8 -> N9;
 }

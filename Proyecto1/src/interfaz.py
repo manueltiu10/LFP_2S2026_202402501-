@@ -351,7 +351,8 @@ class AplicacionLSON:
             return self.guardar_como()
         try:
             with open(self.ruta_actual, "w", encoding="utf-8") as f:
-                f.write(self.editor.get("1.0", "end-1c"))
+                f.write(self.editor.get("1.0", "end-1c")) 
+                
         except OSError as exc:
             messagebox.showerror("Guardar", f"No se pudo guardar el archivo:\n{exc}")
             return False

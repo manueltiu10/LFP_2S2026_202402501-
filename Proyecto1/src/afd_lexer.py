@@ -1,41 +1,4 @@
-"""
-Analizador léxico de LSON implementado como un AFD (autómata finito determinista).
-
-El AFD reconoce estos lexemas (expresiones regulares en notación formal, que son
-las que se usan para construir el árbol de expresión del manual técnico):
-
-    SÍMBOLO   ->  { | } | [ | ] | : | ;
-    CADENA    ->  " (cualquier carácter menos " y salto de línea)* "
-    NÚMERO    ->  (-)? [0-9]+ ( . [0-9]+ )?
-    ESPACIO   ->  (espacio | tab | \r | \n)+          (se ignora)
-
-Estados del AFD (los nombres coinciden con el diagrama del manual técnico):
-
-    q0  inicial
-    q1  espacios en blanco                      (aceptación, se ignora)
-    q2  dentro de una cadena
-    q3  cadena cerrada                          (aceptación -> CADENA)
-    q4  signo '-' leído
-    q5  parte entera                            (aceptación -> NUMERO)
-    q6  punto decimal leído
-    q7  parte decimal                           (aceptación -> NUMERO)
-    q8  símbolo reconocido                      (aceptación -> LLAVE_ABRE, etc.)
-
-Transiciones:
-
-    q0 --espacio--> q1          q1 --espacio--> q1
-    q0 --"--------> q2          q2 --cualquier otro (no " ni \n)--> q2
-    q0 --'-'-----> q4           q2 --"--> q3
-    q0 --dígito--> q5           q4 --dígito--> q5
-    q0 --símbolo-> q8           q5 --dígito--> q5     q5 --'.'--> q6
-                                q6 --dígito--> q7     q7 --dígito--> q7
-
-Si en un estado no existe transición para el carácter actual, el lexema termina:
-  * si el estado es de aceptación se genera el token;
-  * si no lo es (q2, q4, q6) o no se pudo salir de q0, se registra un error léxico.
-"""
 from __future__ import annotations
-
 
 class Token:
     def __init__(self, tipo: str, lexema: str, fila: int, columna: int, valor: str | None = None):
@@ -48,7 +11,6 @@ class Token:
 
     def __repr__(self) -> str:
         return f"Token(tipo={self.tipo!r}, lexema={self.lexema!r}, fila={self.fila}, col={self.columna})"
-
 
 class ErrorReporte:
     def __init__(self, categoria: str, lexema: str, descripcion: str, fila: int, columna: int):
