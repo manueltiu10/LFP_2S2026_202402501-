@@ -1,0 +1,7 @@
+TAREA t1 {
+}
+descripcion: "Fuera de orden"
+asignada_a: a1;
+ORGANIZACION org_lfp {
+}
+nombre: "Org";

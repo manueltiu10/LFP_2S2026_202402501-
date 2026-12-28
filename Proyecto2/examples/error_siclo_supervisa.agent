@@ -1,0 +1,17 @@
+ORGANIZACION org_lfp {
+}
+nombre: "Org";
+AGENTE a1 {
+}
+nombre: "A1";
+rol: "R1";
+objetivo: "O1";
+organizacion: org_lfp;
+AGENTE a2 {
+}
+nombre: "A2";
+rol: "R2";
+objetivo: "O2";
+organizacion: org_lfp;
+SUPERVISA a1 -> a2;
+SUPERVISA a2 -> a1;

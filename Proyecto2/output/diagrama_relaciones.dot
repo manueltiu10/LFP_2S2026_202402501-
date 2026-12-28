@@ -1,0 +1,15 @@
+digraph Agentes {
+  rankdir=TB;
+  node [shape=box, style="rounded,filled", fillcolor="#f4f6f9"];
+  subgraph cluster_org_core {
+    label="Núcleo (org_core)";
+    planner [label="planner\nPlanner"];
+  }
+  subgraph cluster_org_qa {
+    label="Calidad (org_qa)";
+    tester [label="tester\nTester"];
+  }
+  planner -> tester [style=solid, color="#1f2937"];
+  planner -> tester [style=dotted, arrowhead=vee, color="#2563eb"];
+  tester -> planner [style=dotted, arrowhead=vee, color="#2563eb"];
+}

@@ -1,0 +1,13 @@
+ORGANIZACION org_lfp {
+}
+nombre: "Org";
+AGENTE a1 {
+}
+nombre: "A1";
+rol: "R1";
+objetivo: "O1";
+organizacion: org_lfp;
+TAREA t1 {
+}
+descripcion: "Tarea huérfana";
+asignada_a: agente_no_existe;

@@ -1,0 +1,22 @@
+ORGANIZACION org_core {
+}
+nombre: "Núcleo";
+ORGANIZACION org_qa {
+}
+nombre: "Calidad";
+AGENTE planner {
+}
+nombre: "Planner";
+rol: "Planificar";
+objetivo: "Definir hitos";
+organizacion: org_core;
+AGENTE tester {
+}
+nombre: "Tester";
+rol: "Probar";
+objetivo: "Detectar fallos";
+organizacion: org_qa;
+SUPERVISA planner -> tester;
+COMUNICA planner -> tester;
+COMUNICA tester -> planner;
+
